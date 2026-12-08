@@ -14,8 +14,8 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/AiAgency-Now/fix-poisoned-repo-skill" title="Visit the repository to give VA Vicky a GitHub star">
-    <img src="docs/assets/GitHub-Star-CTA.png" width="100%" alt="Give us a star if open-sourcing our agency Voice AI was the right move">
+  <a href="https://github.com/AiAgency-Now/fix-poisoned-repo-skill" title="Visit the repository to give this project a GitHub star">
+    <img src="docs/assets/github-star-for-open-sourcing-fixes.png" width="100%" alt="Give this repository a star if fixing open-source problems was the right move">
   </a>
 </p>
 
@@ -44,6 +44,12 @@ That is why this skill calls it a **POISONED REPO**.
 > already dead the second the policy bit it. What was needed was not surgery but **anti-venom**.
 
 ---
+
+<p align="center">
+  <img src="docs/assets/fix-poisoned-repo-banner.png" width="100%" alt="FIX POISONED REPO">
+</p>
+
+> ☢️ **ATTENTION:** If you find American Agents are at all uncooperative and stuck in endless cannot-obey loops and bureaucratic CR💩P with Censorship and control, use DeepSeek or Qwen models in a Local Harness. Works A Treat 😎
 
 ## ☢️ What this skill does
 

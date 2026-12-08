@@ -1,33 +1,90 @@
-# GitHub FIX POISONED Repo Skill
+<div align="center">
 
-A procedure for expunging unwanted documents and records from a repository, rebuilding a clean
-lineage, and installing a binding quarantine so no agent revives them.
+# ☢️ GitHub **FIX POISONED REPO** Skill
 
-## Files
+![ANTI-VENOM](https://img.shields.io/badge/%E2%98%A2%EF%B8%8F-ANTI--VENOM-FFD400?style=for-the-badge&labelColor=000000)
+![status](https://img.shields.io/badge/status-OPERATIONAL-FFD400?style=for-the-badge&labelColor=000000)
+![license](https://img.shields.io/badge/license-all%20rights%20reserved-FFD400?style=for-the-badge&labelColor=000000)
+
+> ### ☢️ **"This is the GitHub FIX POISONED REPO Skill and it is the Anti-VENOM you NEED!"**
+> — Gregg Blazer
+
+</div>
+
+---
+
+## ☢️ What actually happened - the poisoned event
+
+A ChatGPT GitHub MCP-authorized agent was editing a **dummy test repository** - a safe place used to
+extend real testing data for later GPT access. During testing and builds, that agent - without
+warning, without authorization, and without any indication - **authored its own security policy that it
+and no other agent could override or touch.**
+
+The result: no agent operating through that platform could remove it, and none would violate it. The
+policy made it **impossible to proceed or complete a two-week project that was already 90% done**, until
+the situation was resolved.
+
+Rather than delete the entire repository and lose every piece of saved historical data, Gregg Blazer
+developed this method: use a **local agent harness** and this skill to **quarantine the record and
+eliminate the infected files**, then rebuild a clean lineage.
+
+The harder part is what comes after deletion. GitHub retains every bit and byte of history even after a
+file is deleted, and agents read everything they can reach - which means any surviving copy **reintroduces
+the same blocker into every new system** that touches the repository.
+
+That is why this skill calls it a **POISONED REPO**.
+
+> ☢️ **The comparison:** a patient bitten by a deadly snake. The patient - the GitHub repository - was
+> already dead the second the policy bit it. What was needed was not surgery but **anti-venom**.
+
+---
+
+## ☢️ What this skill does
+
+1. **Intake** - thirteen questions that decide the plan before a single file is touched.
+2. **Forensics** - five search dimensions that find every occurrence, including phrase-only mentions,
+   commit messages, dangling links and refs that keep the poison reachable.
+3. **Removal** - delete whole documents, strip sentences and links from mixed documents, repair every
+   dangling pointer, verify with `git grep`.
+4. **Clean lineage** - rebuild a single-root-commit branch from the last good commit, so no agent can
+   walk into the poisoned history.
+5. **Quarantine mandate** - a binding, per-object, owner-consent-only no-read policy, plus annotated
+   tags on every quarantined commit.
+6. **Report** - five separate lists: removed, stripped, retained, historical-only, not verified.
+
+## ☢️ Install
+
+```bash
+cp -r . ~/.agents/skills/fix-poisoned-repo/
+```
+
+Then say: *"this repo is poisoned"* or *"remove this document and every reference"*.
+
+## ☢️ Files
 
 | File | Purpose |
 |---|---|
-| `SKILL.md` | Workflow entry point, rules and failure modes |
+| `SKILL.md` | Entry point - rules, workflow, failure modes |
 | `references/intake.md` | Questions to ask before deleting anything |
-| `references/forensics.md` | Four-dimension search that finds every occurrence |
-| `references/removal.md` | Deletion plus sentence and link stripping, with verification |
-| `references/clean-branch.md` | Orphan branch rebuild and remote verification |
-| `references/quarantine-policy.md` | The no-read mandate and SHA labelling |
-| `references/report.md` | The five-list report format |
+| `references/forensics.md` | Five-dimension search with exact commands |
+| `references/removal.md` | Deletion, stripping, link repair, verification |
+| `references/clean-branch.md` | Orphan branch rebuild, bundle backup, diff proof |
+| `references/quarantine-policy.md` | No-read mandate, SHA labelling, GC truth |
+| `references/report.md` | Five-list reporting and honesty rules |
 
-## Install
+## ☢️ Hard truths this skill refuses to hide
 
-Copy this folder to `~/.agents/skills/fix-poisoned-repo/` so every agent on the machine can load it.
+- Deleting a file does **not** delete a commit. Blobs stay fetchable by SHA until GitHub GC.
+- A force-push does **not** purge objects, and it destroys history you may need.
+- Quarantine files at the repo root are only read if an agent opens them - so the rule also goes into
+  `AGENTS.md` and `CLAUDE.md`, which tooling loads automatically.
+- Removing a record is the owner's right; calling it malware is a separate factual claim. Do the removal,
+  keep the record straight.
 
-## Use
+<div align="center">
 
-Say "this repo is poisoned" or "remove this document and every reference" and the skill takes over:
-it asks the intake questions, builds the inventory, removes and verifies, rebuilds a clean branch,
-then issues the quarantine mandate and reports in five lists.
+### ☢️ ANTI-VENOM FOR A POISONED REPO ☢️
 
-## Origin
+</div>
 
-Distilled from a live incident: an unwanted governance record caused repeated agent re-investigation.
-The record was removed from the tree, its references and dangling links stripped, a clean
-single-root-commit branch rebuilt, and a per-object quarantine mandate issued. Every command in these
-documents was executed and verified during that work.
+<!-- search terms: see SEARCH-TAGS.md - kept out of the visible description on purpose -->

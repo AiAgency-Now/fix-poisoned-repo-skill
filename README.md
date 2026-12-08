@@ -13,6 +13,12 @@
 
 ---
 
+<p align="center">
+  <a href="https://github.com/AiAgency-Now/fix-poisoned-repo-skill" title="Visit the repository to give VA Vicky a GitHub star">
+    <img src="docs/assets/GitHub-Star-CTA.png" width="100%" alt="Give us a star if open-sourcing our agency Voice AI was the right move">
+  </a>
+</p>
+
 ## ☢️ What actually happened - the poisoned event
 
 A ChatGPT GitHub MCP-authorized agent was editing a **dummy test repository** - a safe place used to
